@@ -1,0 +1,24 @@
+{
+  "lab_tests": [
+    { "code": "4548-4", "coding_system": "LOINC", "name": "Hemoglobin A1c" },
+    { "code": "2339-0", "coding_system": "LOINC", "name": "Glucose blood" },
+    { "code": "718-7", "coding_system": "LOINC", "name": "Hemoglobin" },
+    { "code": "789-8", "coding_system": "LOINC", "name": "Red blood cell count" },
+    { "code": "6690-2", "coding_system": "LOINC", "name": "White blood cell count" },
+    { "code": "777-3", "coding_system": "LOINC", "name": "Platelet count" },
+    { "code": "2093-3", "coding_system": "LOINC", "name": "Total cholesterol" },
+    { "code": "2085-9", "coding_system": "LOINC", "name": "HDL cholesterol" },
+    { "code": "2089-1", "coding_system": "LOINC", "name": "LDL cholesterol" },
+    { "code": "2571-8", "coding_system": "LOINC", "name": "Triglycerides" },
+    { "code": "3024-7", "coding_system": "LOINC", "name": "Thyroid stimulating hormone" },
+    { "code": "1742-6", "coding_system": "LOINC", "name": "ALT liver enzyme" },
+    { "code": "1920-8", "coding_system": "LOINC", "name": "AST liver enzyme" },
+    { "code": "2160-0", "coding_system": "LOINC", "name": "Creatinine" },
+    { "code": "3094-0", "coding_system": "LOINC", "name": "Blood urea nitrogen" },
+    { "code": "5804-0", "coding_system": "LOINC", "name": "Urine protein" },
+    { "code": "32710-6", "coding_system": "LOINC", "name": "Urine leukocytes" },
+    { "code": "1988-5", "coding_system": "LOINC", "name": "CRP" },
+    { "code": "57021-8", "coding_system": "LOINC", "name": "CBC panel" },
+    { "code": "24323-8", "coding_system": "LOINC", "name": "Chest X-ray" }
+  ]
+}

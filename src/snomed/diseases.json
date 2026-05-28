@@ -1,0 +1,124 @@
+{
+  "diseases": [
+    {
+      "code": "I10",
+      "coding_system": "ICD-10",
+      "name": "Essential hypertension",
+      "category": "Cardiovascular"
+    },
+    {
+      "code": "E11",
+      "coding_system": "ICD-10",
+      "name": "Type 2 diabetes mellitus",
+      "category": "Endocrine"
+    },
+    {
+      "code": "J45",
+      "coding_system": "ICD-10",
+      "name": "Asthma",
+      "category": "Respiratory"
+    },
+    {
+      "code": "J18.9",
+      "coding_system": "ICD-10",
+      "name": "Pneumonia unspecified",
+      "category": "Respiratory"
+    },
+    {
+      "code": "N39.0",
+      "coding_system": "ICD-10",
+      "name": "Urinary tract infection",
+      "category": "Genitourinary"
+    },
+    {
+      "code": "K21.9",
+      "coding_system": "ICD-10",
+      "name": "Gastroesophageal reflux disease",
+      "category": "Digestive"
+    },
+    {
+      "code": "E78.5",
+      "coding_system": "ICD-10",
+      "name": "Hyperlipidemia",
+      "category": "Metabolic"
+    },
+    {
+      "code": "J44.9",
+      "coding_system": "ICD-10",
+      "name": "Chronic obstructive pulmonary disease",
+      "category": "Respiratory"
+    },
+    {
+      "code": "M54.5",
+      "coding_system": "ICD-10",
+      "name": "Low back pain",
+      "category": "Musculoskeletal"
+    },
+    {
+      "code": "F41.9",
+      "coding_system": "ICD-10",
+      "name": "Anxiety disorder",
+      "category": "Mental health"
+    },
+    {
+      "code": "G43.9",
+      "coding_system": "ICD-10",
+      "name": "Migraine",
+      "category": "Neurological"
+    },
+    {
+      "code": "A09",
+      "coding_system": "ICD-10",
+      "name": "Infectious gastroenteritis",
+      "category": "Infectious disease"
+    },
+    {
+      "code": "M17.9",
+      "coding_system": "ICD-10",
+      "name": "Knee osteoarthritis",
+      "category": "Musculoskeletal"
+    },
+    {
+      "code": "E03.9",
+      "coding_system": "ICD-10",
+      "name": "Hypothyroidism",
+      "category": "Endocrine"
+    },
+    {
+      "code": "I25.1",
+      "coding_system": "ICD-10",
+      "name": "Coronary artery disease",
+      "category": "Cardiovascular"
+    },
+    {
+      "code": "L20.9",
+      "coding_system": "ICD-10",
+      "name": "Atopic dermatitis",
+      "category": "Dermatology"
+    },
+    {
+      "code": "H10.9",
+      "coding_system": "ICD-10",
+      "name": "Conjunctivitis",
+      "category": "Ophthalmology"
+    },
+    {
+      "code": "K52.9",
+      "coding_system": "ICD-10",
+      "name": "Noninfective gastroenteritis",
+      "category": "Digestive"
+    },
+    {
+      "code": "R51",
+      "coding_system": "ICD-10",
+      "name": "Headache",
+      "category": "Neurological"
+    },
+    {
+      "code": "J06.9",
+      "coding_system": "ICD-10",
+      "name": "Upper respiratory infection",
+      "category": "Respiratory"
+    }
+  ]
+}

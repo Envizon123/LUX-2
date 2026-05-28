@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Luxe Health — European SaaS palette: light grey, white, muted blue */
+@layer base {
+  :root {
+    --background: 210 25% 98%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    --primary: 212 60% 48%;
+    --primary-foreground: 0 0% 100%;
+    --primary-soft: 212 70% 96%;
+
+    --secondary: 210 20% 96%;
+    --secondary-foreground: 215 25% 25%;
+
+    --muted: 210 20% 95%;
+    --muted-foreground: 215 15% 45%;
+
+    --accent: 188 55% 92%;
+    --accent-foreground: 200 60% 25%;
+
+    --success: 152 50% 42%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 85% 52%;
+    --warning-foreground: 0 0% 100%;
+    --destructive: 0 70% 52%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 20% 90%;
+    --input: 215 20% 92%;
+    --ring: 212 60% 48%;
+
+    --radius: 0.75rem;
+
+    --shadow-sm: 0 1px 2px 0 hsl(215 25% 15% / 0.04);
+    --shadow-md: 0 4px 16px -4px hsl(215 25% 15% / 0.08);
+    --shadow-lg: 0 12px 32px -8px hsl(215 25% 15% / 0.10);
+
+    --gradient-primary: linear-gradient(135deg, hsl(212 60% 48%), hsl(200 70% 55%));
+    --gradient-soft: linear-gradient(180deg, hsl(210 30% 99%), hsl(210 25% 96%));
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 215 25% 25%;
+    --sidebar-primary: 212 60% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 212 70% 96%;
+    --sidebar-accent-foreground: 212 60% 35%;
+    --sidebar-border: 215 20% 92%;
+    --sidebar-ring: 212 60% 48%;
+  }
+
+  .dark {
+    --background: 215 30% 10%;
+    --foreground: 210 20% 95%;
+    --card: 215 28% 13%;
+    --card-foreground: 210 20% 95%;
+    --popover: 215 28% 13%;
+    --popover-foreground: 210 20% 95%;
+    --primary: 212 70% 60%;
+    --primary-foreground: 215 30% 10%;
+    --primary-soft: 212 50% 20%;
+    --secondary: 215 25% 18%;
+    --secondary-foreground: 210 20% 95%;
+    --muted: 215 25% 18%;
+    --muted-foreground: 215 15% 65%;
+    --accent: 200 40% 25%;
+    --accent-foreground: 200 60% 90%;
+    --border: 215 25% 20%;
+    --input: 215 25% 20%;
+    --ring: 212 70% 60%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  html, body, #root { height: 100%; }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-feature-settings: 'cv11', 'ss01';
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 { letter-spacing: -0.02em; }
+}
+
+@layer components {
+  .stat-card {
+    @apply bg-card rounded-xl border p-5 transition-all hover:shadow-[var(--shadow-md)];
+  }
+  .soft-card {
+    @apply bg-card rounded-xl border;
+    box-shadow: var(--shadow-sm);
+  }
+  .pill {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium;
+  }
+}
+
+/* Print tweaks for A4 prescriptions */
+@media print {
+  @page { size: A4; margin: 12mm; }
+  html, body { background: white; color: black; margin: 0; padding: 0; }
+  .printable-prescription { width: 210mm !important; min-height: 297mm !important; margin: 0 auto !important; padding: 0 !important; page-break-after: always; box-sizing: border-box; }
+  /* Limit content width to leave printer margins and avoid overflow */
+  .printable-prescription { width: auto !important; max-width: calc(210mm - 24mm) !important; }
+  .printable-prescription, .printable-prescription > div { box-sizing: border-box; overflow: hidden !important; }
+  .printable-prescription > div { border: 1px solid #000 !important; padding: 10mm !important; border-radius: 0 !important; box-shadow: none !important; }
+  /* Remove rounded corners for print */
+  .printable-prescription .rounded { border-radius: 0 !important; }
+  /* Ensure borders are solid and visible */
+  .printable-prescription .border-black\/80, .printable-prescription .border-black, .printable-prescription .border-black\/50 { border-color: #000 !important; opacity: 1 !important; }
+  .printable-prescription table { border-collapse: collapse !important; table-layout: fixed !important; width: 100% !important; word-break: break-word; }
+  .printable-prescription th, .printable-prescription td { border: 1px solid #000 !important; padding: 6px !important; vertical-align: top; }
+  /* Signature & stamp boxes sizing */
+  /* Signature & stamp boxes sizing and layout fixes to avoid overflow */
+  .printable-prescription footer .h-16 { height: 56px !important; width: 100% !important; }
+  .printable-prescription footer .grid { gap: 8px !important; }
+  .printable-prescription footer > .grid { grid-template-columns: 1fr 1fr !important; }
+  .printable-prescription footer .flex, .printable-prescription footer .grid > div { min-width: 0 !important; }
+  .printable-prescription .min-h-\[56px\] { min-height: 56px !important; }
+  /* Hide non-print UI elements */
+  .no-print, .print-hidden { display: none !important; }
+  /* Ensure color print fidelity */
+  .printable-prescription * { -webkit-print-color-adjust: exact; print-color-adjust: exact; color-adjust: exact; }
+
+  /* Header/logo responsiveness to avoid wide fixed boxes */
+  .printable-prescription .h-20.w-20 { height: auto !important; width: auto !important; max-width: 60mm !important; max-height: 20mm !important; }
+  .printable-prescription header .flex { flex-wrap: wrap !important; }
+}

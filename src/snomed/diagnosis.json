@@ -1,0 +1,24 @@
+{
+  "diagnosis": [
+    { "code": "I10", "coding_system": "ICD-10", "name": "Essential hypertension" },
+    { "code": "E11", "coding_system": "ICD-10", "name": "Type 2 diabetes mellitus" },
+    { "code": "J45", "coding_system": "ICD-10", "name": "Asthma" },
+    { "code": "J18.9", "coding_system": "ICD-10", "name": "Pneumonia" },
+    { "code": "N39.0", "coding_system": "ICD-10", "name": "Urinary tract infection" },
+    { "code": "K21.9", "coding_system": "ICD-10", "name": "GERD" },
+    { "code": "E78.5", "coding_system": "ICD-10", "name": "Hyperlipidemia" },
+    { "code": "J44.9", "coding_system": "ICD-10", "name": "COPD" },
+    { "code": "M54.5", "coding_system": "ICD-10", "name": "Low back pain" },
+    { "code": "F41.9", "coding_system": "ICD-10", "name": "Anxiety disorder" },
+    { "code": "G43.9", "coding_system": "ICD-10", "name": "Migraine" },
+    { "code": "A09", "coding_system": "ICD-10", "name": "Gastroenteritis" },
+    { "code": "M17.9", "coding_system": "ICD-10", "name": "Osteoarthritis knee" },
+    { "code": "E03.9", "coding_system": "ICD-10", "name": "Hypothyroidism" },
+    { "code": "I25.1", "coding_system": "ICD-10", "name": "Coronary artery disease" },
+    { "code": "L20.9", "coding_system": "ICD-10", "name": "Atopic dermatitis" },
+    { "code": "H10.9", "coding_system": "ICD-10", "name": "Conjunctivitis" },
+    { "code": "K52.9", "coding_system": "ICD-10", "name": "Gastroenteritis noninfective" },
+    { "code": "R51", "coding_system": "ICD-10", "name": "Headache" },
+    { "code": "J06.9", "coding_system": "ICD-10", "name": "Upper respiratory infection" }
+  ]
+}

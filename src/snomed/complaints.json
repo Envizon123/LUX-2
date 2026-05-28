@@ -1,0 +1,24 @@
+{
+  "complaints": [
+    { "code": "R05", "coding_system": "ICD-10", "name": "Cough" },
+    { "code": "R50.9", "coding_system": "ICD-10", "name": "Fever unspecified" },
+    { "code": "R51", "coding_system": "ICD-10", "name": "Headache" },
+    { "code": "R07.9", "coding_system": "ICD-10", "name": "Chest pain" },
+    { "code": "R06.0", "coding_system": "ICD-10", "name": "Shortness of breath" },
+    { "code": "R11", "coding_system": "ICD-10", "name": "Nausea and vomiting" },
+    { "code": "R42", "coding_system": "ICD-10", "name": "Dizziness" },
+    { "code": "R53", "coding_system": "ICD-10", "name": "Fatigue" },
+    { "code": "R10.9", "coding_system": "ICD-10", "name": "Abdominal pain" },
+    { "code": "R19.7", "coding_system": "ICD-10", "name": "Diarrhea" },
+    { "code": "R06.2", "coding_system": "ICD-10", "name": "Wheezing" },
+    { "code": "R35", "coding_system": "ICD-10", "name": "Frequent urination" },
+    { "code": "R63.1", "coding_system": "ICD-10", "name": "Excessive thirst" },
+    { "code": "R21", "coding_system": "ICD-10", "name": "Skin rash" },
+    { "code": "R52", "coding_system": "ICD-10", "name": "General pain" },
+    { "code": "M25.5", "coding_system": "ICD-10", "name": "Joint pain" },
+    { "code": "R00.2", "coding_system": "ICD-10", "name": "Palpitations" },
+    { "code": "R04.0", "coding_system": "ICD-10", "name": "Nose bleeding" },
+    { "code": "R68.83", "coding_system": "ICD-10", "name": "Chills" },
+    { "code": "R13", "coding_system": "ICD-10", "name": "Difficulty swallowing" }
+  ]
+}
